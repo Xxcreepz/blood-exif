@@ -1,0 +1,2 @@
+/// Upright photos: reads the EXIF orientation of a JPEG and turns decoded pixels to match. Pure Blood.
+Package { name: "exif", version: "0.1.0", deps: [Dep { name: "image", source: .Blood }] }
