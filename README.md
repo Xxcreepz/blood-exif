@@ -1,5 +1,7 @@
 # exif
 
+[![BloodPkg](https://bloodpkg.org/badge/xxcreepz/blood-exif.svg)](https://bloodpkg.org/pkg/xxcreepz/blood-exif/)
+
 Upright photos for [Blood](https://github.com/anomalyco/blood). Its `image` package leaves the EXIF orientation out on purpose; this one reads it and turns the pixels.
 
 ```blood
